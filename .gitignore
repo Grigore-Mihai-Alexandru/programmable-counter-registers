@@ -1,0 +1,17 @@
+# Foldere de lucru ModelSim/Questa
+work/
+etc/
+attempts/
+
+
+# Fișiere temporare și log-uri
+*.wlf
+*.bak
+*.log
+transcript
+*.ini
+*.opt
+
+# Fișiere de backup ale editorului
+*~
+~*

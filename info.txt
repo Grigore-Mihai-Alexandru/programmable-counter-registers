@@ -1,0 +1,33 @@
+registri din interiorul dutului!
+
+0. CTL    [ ENABLE, UP_DOWN, CLK_DIV, CONTINUE_AT_OVERFLOW,  ... , LOAD  ]   //control register
+              7       6         5:4     3                    2:1    0 R/W1C  (1CLEAR) IL FACE AUTOMAT 0 DUPA UN TACT
+
+1.COUNTER VALUE     7:0   R    |    0x00
+2.LIMIT             7:0   R/W  |    0xFF
+3.DATA_IN           7:0   R/W  |    0x00
+                                  LA RESET
+
+
+
+
+CLK_DIV   NR_TACTE
+  0         1
+  1         2
+  2         4
+  3         8
+
+
+PROGRAMABLE COUNTER DUT
+INTRARI:
+    ->VALID  1bit
+    ->R/~W   1bit
+    ->ADDR   2biti
+    ->D_IN   8biti
+    
+
+IESIRI: 
+    ->COUNT_O 8biti
+    ->OVF_O   1bit
+    ->D_OUT   8biti
+    VA DA IN URMATORUL TACT DE CEAS VALOAREA REGISTRULUI CERUT
